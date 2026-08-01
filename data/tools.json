@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "name": "ChatGPT",
+    "slug": "chatgpt",
+    "description": "A general-purpose AI assistant for conversation, writing, coding, research, and multimodal reasoning.",
+    "website": "https://chatgpt.com",
+    "category": "AI Chat",
+    "pricing": "Freemium",
+    "company": "OpenAI",
+    "featured": true,
+    "tags": [
+      "chatbot",
+      "llm",
+      "writing"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Claude",
+    "slug": "claude",
+    "description": "A conversational AI assistant focused on analysis, writing, coding help, document understanding, and long-context work.",
+    "website": "https://claude.ai",
+    "category": "AI Chat",
+    "pricing": "Freemium",
+    "company": "Anthropic",
+    "featured": true,
+    "tags": [
+      "chatbot",
+      "analysis",
+      "documents"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Gemini",
+    "slug": "gemini",
+    "description": "Google's multimodal AI assistant for search-aware answers, productivity workflows, coding support, and creative tasks.",
+    "website": "https://gemini.google.com",
+    "category": "AI Chat",
+    "pricing": "Freemium",
+    "company": "Google",
+    "featured": true,
+    "tags": [
+      "chatbot",
+      "multimodal",
+      "google"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Perplexity",
+    "slug": "perplexity",
+    "description": "An AI answer engine that combines conversational search with cited sources for fast research and discovery.",
+    "website": "https://www.perplexity.ai",
+    "category": "Research",
+    "pricing": "Freemium",
+    "company": "Perplexity AI",
+    "featured": true,
+    "tags": [
+      "search",
+      "research",
+      "citations"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Microsoft Copilot",
+    "slug": "microsoft-copilot",
+    "description": "An AI assistant integrated across Microsoft services for web answers, document drafting, summaries, and productivity support.",
+    "website": "https://copilot.microsoft.com",
+    "category": "Productivity",
+    "pricing": "Freemium",
+    "company": "Microsoft",
+    "featured": true,
+    "tags": [
+      "assistant",
+      "productivity",
+      "microsoft"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Poe",
+    "slug": "poe",
+    "description": "A multi-model chat platform for using and comparing AI assistants from several providers in one interface.",
+    "website": "https://poe.com",
+    "category": "AI Chat",
+    "pricing": "Freemium",
+    "company": "Quora",
+    "featured": false,
+    "tags": [
+      "chatbot",
+      "models",
+      "comparison"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Character.AI",
+    "slug": "character-ai",
+    "description": "A conversational AI platform for creating and chatting with role-based characters and interactive personas.",
+    "website": "https://character.ai",
+    "category": "AI Chat",
+    "pricing": "Freemium",
+    "company": "Character.AI",
+    "featured": false,
+    "tags": [
+      "characters",
+      "chatbot",
+      "roleplay"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Cursor",
+    "slug": "cursor",
+    "description": "An AI-native code editor that helps developers edit, generate, understand, and refactor code across projects.",
+    "website": "https://www.cursor.com",
+    "category": "Coding",
+    "pricing": "Freemium",
+    "company": "Anysphere",
+    "featured": true,
+    "tags": [
+      "code-editor",
+      "programming",
+      "developer"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "GitHub Copilot",
+    "slug": "github-copilot",
+    "description": "An AI pair programmer that suggests code, explains implementations, assists with tests, and supports developer workflows.",
+    "website": "https://github.com/features/copilot",
+    "category": "Coding",
+    "pricing": "Paid",
+    "company": "GitHub",
+    "featured": true,
+    "tags": [
+      "coding",
+      "autocomplete",
+      "github"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Replit AI",
+    "slug": "replit-ai",
+    "description": "AI coding features inside Replit for generating apps, explaining code, debugging, and building software in the browser.",
+    "website": "https://replit.com/ai",
+    "category": "Coding",
+    "pricing": "Freemium",
+    "company": "Replit",
+    "featured": true,
+    "tags": [
+      "coding",
+      "ide",
+      "apps"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "v0",
+    "slug": "v0",
+    "description": "A generative UI tool that turns prompts into React, Tailwind CSS, and shadcn/ui interface code.",
+    "website": "https://v0.dev",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "company": "Vercel",
+    "featured": true,
+    "tags": [
+      "ui",
+      "react",
+      "frontend"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Bolt.new",
+    "slug": "bolt-new",
+    "description": "A browser-based AI development environment for generating, editing, running, and deploying full-stack web applications.",
+    "website": "https://bolt.new",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "company": "StackBlitz",
+    "featured": true,
+    "tags": [
+      "web-apps",
+      "full-stack",
+      "developer"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Lovable",
+    "slug": "lovable",
+    "description": "An AI product builder for creating web apps from natural language prompts with editable code and deployment workflows.",
+    "website": "https://lovable.dev",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "company": "Lovable",
+    "featured": true,
+    "tags": [
+      "app-builder",
+      "frontend",
+      "prototyping"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Windsurf",
+    "slug": "windsurf",
+    "description": "An agentic code editor for navigating large codebases, making multi-file changes, and accelerating software development.",
+    "website": "https://windsurf.com",
+    "category": "Coding",
+    "pricing": "Freemium",
+    "company": "Cognition",
+    "featured": false,
+    "tags": [
+      "code-editor",
+      "agents",
+      "developer"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Tabnine",
+    "slug": "tabnine",
+    "description": "An AI coding assistant that provides code completions and team-aware suggestions with enterprise deployment options.",
+    "website": "https://www.tabnine.com",
+    "category": "Coding",
+    "pricing": "Freemium",
+    "company": "Tabnine",
+    "featured": false,
+    "tags": [
+      "autocomplete",
+      "coding",
+      "enterprise"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Codeium",
+    "slug": "codeium",
+    "description": "An AI developer toolkit offering code completion, chat, search, and codebase-aware assistance across popular IDEs.",
+    "website": "https://codeium.com",
+    "category": "Coding",
+    "pricing": "Freemium",
+    "company": "Exafunction",
+    "featured": false,
+    "tags": [
+      "coding",
+      "ide",
+      "autocomplete"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Amazon Q Developer",
+    "slug": "amazon-q-developer",
+    "description": "An AI assistant for building, understanding, testing, and modernizing applications with strong AWS workflow integration.",
+    "website": "https://aws.amazon.com/q/developer",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "company": "Amazon Web Services",
+    "featured": false,
+    "tags": [
+      "aws",
+      "coding",
+      "cloud"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Midjourney",
+    "slug": "midjourney",
+    "description": "An AI image generation platform known for high-quality artistic visuals, concept art, illustrations, and creative exploration.",
+    "website": "https://www.midjourney.com",
+    "category": "Image Generation",
+    "pricing": "Paid",
+    "company": "Midjourney",
+    "featured": true,
+    "tags": [
+      "image",
+      "art",
+      "generative"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "DALL-E",
+    "slug": "dall-e",
+    "description": "OpenAI's image generation system for creating and editing visuals from detailed natural language prompts.",
+    "website": "https://openai.com/dall-e",
+    "category": "Image Generation",
+    "pricing": "Freemium",
+    "company": "OpenAI",
+    "featured": true,
+    "tags": [
+      "image",
+      "generation",
+      "editing"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Leonardo AI",
+    "slug": "leonardo-ai",
+    "description": "A creative image generation suite for producing art, game assets, product visuals, and brand-ready graphics.",
+    "website": "https://leonardo.ai",
+    "category": "Image Generation",
+    "pricing": "Freemium",
+    "company": "Leonardo.Ai",
+    "featured": true,
+    "tags": [
+      "image",
+      "design",
+      "assets"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Ideogram",
+    "slug": "ideogram",
+    "description": "An AI image generator with strong text rendering capabilities for posters, logos, typography, and social visuals.",
+    "website": "https://ideogram.ai",
+    "category": "Image Generation",
+    "pricing": "Freemium",
+    "company": "Ideogram",
+    "featured": true,
+    "tags": [
+      "image",
+      "typography",
+      "design"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Stable Diffusion",
+    "slug": "stable-diffusion",
+    "description": "An open image generation model ecosystem used for text-to-image, image editing, fine-tuning, and creative tooling.",
+    "website": "https://stability.ai",
+    "category": "Image Generation",
+    "pricing": "Open Source",
+    "company": "Stability AI",
+    "featured": true,
+    "tags": [
+      "image",
+      "open-source",
+      "models"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Adobe Firefly",
+    "slug": "adobe-firefly",
+    "description": "Adobe's generative AI platform for creating images, effects, templates, and design assets inside creative workflows.",
+    "website": "https://www.adobe.com/products/firefly.html",
+    "category": "Design",
+    "pricing": "Freemium",
+    "company": "Adobe",
+    "featured": true,
+    "tags": [
+      "design",
+      "image",
+      "creative"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Canva AI",
+    "slug": "canva-ai",
+    "description": "AI-powered design tools inside Canva for generating copy, images, presentations, layouts, and marketing assets.",
+    "website": "https://www.canva.com/ai",
+    "category": "Design",
+    "pricing": "Freemium",
+    "company": "Canva",
+    "featured": true,
+    "tags": [
+      "design",
+      "presentations",
+      "marketing"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Figma AI",
+    "slug": "figma-ai",
+    "description": "AI features in Figma for accelerating interface design, content generation, prototyping, and design system workflows.",
+    "website": "https://www.figma.com/ai",
+    "category": "Design",
+    "pricing": "Freemium",
+    "company": "Figma",
+    "featured": false,
+    "tags": [
+      "design",
+      "ui",
+      "prototyping"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Runway",
+    "slug": "runway",
+    "description": "A generative video platform for creating, editing, extending, and transforming video with AI models.",
+    "website": "https://runwayml.com",
+    "category": "Video Generation",
+    "pricing": "Freemium",
+    "company": "Runway",
+    "featured": true,
+    "tags": [
+      "video",
+      "generation",
+      "editing"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Synthesia",
+    "slug": "synthesia",
+    "description": "An AI video creation platform for producing avatar-led training, sales, onboarding, and internal communication videos.",
+    "website": "https://www.synthesia.io",
+    "category": "Video Generation",
+    "pricing": "Paid",
+    "company": "Synthesia",
+    "featured": true,
+    "tags": [
+      "video",
+      "avatars",
+      "training"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Pika",
+    "slug": "pika",
+    "description": "An AI video generator for turning prompts and images into short cinematic clips, animations, and social content.",
+    "website": "https://pika.art",
+    "category": "Video Generation",
+    "pricing": "Freemium",
+    "company": "Pika",
+    "featured": false,
+    "tags": [
+      "video",
+      "animation",
+      "creative"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Luma Dream Machine",
+    "slug": "luma-dream-machine",
+    "description": "A video generation tool for creating realistic motion, visual scenes, and stylized clips from text or image prompts.",
+    "website": "https://lumalabs.ai/dream-machine",
+    "category": "Video Generation",
+    "pricing": "Freemium",
+    "company": "Luma AI",
+    "featured": false,
+    "tags": [
+      "video",
+      "motion",
+      "generation"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Kling AI",
+    "slug": "kling-ai",
+    "description": "A generative video and image platform for creating dynamic clips, visual effects, and creative media from prompts.",
+    "website": "https://klingai.com",
+    "category": "Video Generation",
+    "pricing": "Freemium",
+    "company": "Kuaishou",
+    "featured": false,
+    "tags": [
+      "video",
+      "image",
+      "generation"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "ElevenLabs",
+    "slug": "elevenlabs",
+    "description": "An AI audio platform for realistic voice generation, voice cloning, dubbing, sound effects, and speech tools.",
+    "website": "https://elevenlabs.io",
+    "category": "Audio",
+    "pricing": "Freemium",
+    "company": "ElevenLabs",
+    "featured": true,
+    "tags": [
+      "voice",
+      "audio",
+      "text-to-speech"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Suno",
+    "slug": "suno",
+    "description": "An AI music creation tool for generating complete songs, instrumentals, and vocals from short prompts.",
+    "website": "https://suno.com",
+    "category": "Audio",
+    "pricing": "Freemium",
+    "company": "Suno",
+    "featured": true,
+    "tags": [
+      "music",
+      "audio",
+      "songs"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Udio",
+    "slug": "udio",
+    "description": "An AI music generation platform for creating songs, extending tracks, and exploring styles from natural language prompts.",
+    "website": "https://www.udio.com",
+    "category": "Audio",
+    "pricing": "Freemium",
+    "company": "Udio",
+    "featured": false,
+    "tags": [
+      "music",
+      "audio",
+      "generation"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Descript",
+    "slug": "descript",
+    "description": "An AI-assisted editor for podcasts and videos with transcription, overdub, screen recording, and text-based editing.",
+    "website": "https://www.descript.com",
+    "category": "Audio",
+    "pricing": "Freemium",
+    "company": "Descript",
+    "featured": false,
+    "tags": [
+      "audio",
+      "video",
+      "editing"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Murf AI",
+    "slug": "murf-ai",
+    "description": "A voice generation platform for creating narration, training audio, product videos, and presentation voiceovers.",
+    "website": "https://murf.ai",
+    "category": "Audio",
+    "pricing": "Freemium",
+    "company": "Murf AI",
+    "featured": false,
+    "tags": [
+      "voiceover",
+      "text-to-speech",
+      "audio"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Grammarly",
+    "slug": "grammarly",
+    "description": "An AI writing assistant for improving grammar, tone, clarity, style, and communication across everyday work.",
+    "website": "https://www.grammarly.com",
+    "category": "Writing",
+    "pricing": "Freemium",
+    "company": "Grammarly",
+    "featured": true,
+    "tags": [
+      "writing",
+      "grammar",
+      "editing"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Jasper",
+    "slug": "jasper",
+    "description": "An AI marketing and content platform for creating brand-aware campaigns, blog posts, ads, and business copy.",
+    "website": "https://www.jasper.ai",
+    "category": "Marketing",
+    "pricing": "Paid",
+    "company": "Jasper",
+    "featured": false,
+    "tags": [
+      "marketing",
+      "copywriting",
+      "brand"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Copy.ai",
+    "slug": "copy-ai",
+    "description": "A go-to-market AI platform for sales, marketing, content workflows, and repeatable business writing tasks.",
+    "website": "https://www.copy.ai",
+    "category": "Marketing",
+    "pricing": "Freemium",
+    "company": "Copy.ai",
+    "featured": false,
+    "tags": [
+      "copywriting",
+      "marketing",
+      "sales"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Writesonic",
+    "slug": "writesonic",
+    "description": "An AI writing and marketing platform for generating articles, landing page copy, ads, chat experiences, and SEO content.",
+    "website": "https://writesonic.com",
+    "category": "Writing",
+    "pricing": "Freemium",
+    "company": "Writesonic",
+    "featured": false,
+    "tags": [
+      "writing",
+      "seo",
+      "marketing"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "QuillBot",
+    "slug": "quillbot",
+    "description": "An AI writing toolkit for paraphrasing, summarizing, checking grammar, generating citations, and refining drafts.",
+    "website": "https://quillbot.com",
+    "category": "Writing",
+    "pricing": "Freemium",
+    "company": "Learneo",
+    "featured": false,
+    "tags": [
+      "paraphrasing",
+      "writing",
+      "summarization"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "DeepL",
+    "slug": "deepl",
+    "description": "An AI translation and writing platform known for high-quality language translation and multilingual communication tools.",
+    "website": "https://www.deepl.com",
+    "category": "Writing",
+    "pricing": "Freemium",
+    "company": "DeepL",
+    "featured": true,
+    "tags": [
+      "translation",
+      "writing",
+      "language"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Notion AI",
+    "slug": "notion-ai",
+    "description": "AI features inside Notion for summarizing notes, drafting content, answering workspace questions, and organizing knowledge.",
+    "website": "https://www.notion.com/product/ai",
+    "category": "Productivity",
+    "pricing": "Paid",
+    "company": "Notion",
+    "featured": true,
+    "tags": [
+      "notes",
+      "productivity",
+      "workspace"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Otter.ai",
+    "slug": "otter-ai",
+    "description": "An AI meeting assistant that records conversations, transcribes speech, summarizes discussions, and captures action items.",
+    "website": "https://otter.ai",
+    "category": "Productivity",
+    "pricing": "Freemium",
+    "company": "Otter.ai",
+    "featured": false,
+    "tags": [
+      "meetings",
+      "transcription",
+      "notes"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Fireflies.ai",
+    "slug": "fireflies-ai",
+    "description": "An AI meeting platform for recording calls, generating transcripts, summarizing discussions, and searching conversation history.",
+    "website": "https://fireflies.ai",
+    "category": "Productivity",
+    "pricing": "Freemium",
+    "company": "Fireflies.ai",
+    "featured": false,
+    "tags": [
+      "meetings",
+      "transcription",
+      "summaries"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Zapier AI",
+    "slug": "zapier-ai",
+    "description": "AI-powered automation tools in Zapier for building workflows, connecting apps, and creating business process assistants.",
+    "website": "https://zapier.com/ai",
+    "category": "Automation",
+    "pricing": "Freemium",
+    "company": "Zapier",
+    "featured": false,
+    "tags": [
+      "automation",
+      "workflows",
+      "integrations"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Make",
+    "slug": "make",
+    "description": "A visual automation platform with AI-assisted workflow building for connecting apps, data, and business operations.",
+    "website": "https://www.make.com",
+    "category": "Automation",
+    "pricing": "Freemium",
+    "company": "Make",
+    "featured": false,
+    "tags": [
+      "automation",
+      "integrations",
+      "workflows"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Surfer SEO",
+    "slug": "surfer-seo",
+    "description": "An AI SEO content platform for planning, optimizing, and improving articles based on search data and content analysis.",
+    "website": "https://surferseo.com",
+    "category": "SEO",
+    "pricing": "Paid",
+    "company": "Surfer",
+    "featured": false,
+    "tags": [
+      "seo",
+      "content",
+      "optimization"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Semrush AI",
+    "slug": "semrush-ai",
+    "description": "AI-enhanced SEO and marketing tools for keyword research, competitive analysis, content planning, and campaign insights.",
+    "website": "https://www.semrush.com",
+    "category": "SEO",
+    "pricing": "Paid",
+    "company": "Semrush",
+    "featured": false,
+    "tags": [
+      "seo",
+      "marketing",
+      "analytics"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Khanmigo",
+    "slug": "khanmigo",
+    "description": "An AI learning assistant from Khan Academy that supports tutoring, practice, lesson planning, and educational guidance.",
+    "website": "https://www.khanmigo.ai",
+    "category": "Education",
+    "pricing": "Freemium",
+    "company": "Khan Academy",
+    "featured": false,
+    "tags": [
+      "education",
+      "tutoring",
+      "learning"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Humata",
+    "slug": "humata",
+    "description": "An AI document analysis tool for asking questions, extracting insights, and summarizing information from files and research papers.",
+    "website": "https://www.humata.ai",
+    "category": "Research",
+    "pricing": "Freemium",
+    "company": "Humata",
+    "featured": false,
+    "tags": [
+      "documents",
+      "research",
+      "summarization"
+    ]
+  }
+]
