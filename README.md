@@ -1,49 +1,92 @@
-# AI Tools Dataset
+# AI Tools Dataset (JSON)
 
 ![MIT License](https://img.shields.io/badge/license-MIT-green.svg)
 ![JSON](https://img.shields.io/badge/data-JSON-blue.svg)
 ![AI](https://img.shields.io/badge/topic-AI-purple.svg)
 ![Dataset](https://img.shields.io/badge/type-Dataset-orange.svg)
 
-A curated open dataset of 50 popular AI tools for developers, builders, researchers, and product teams.
+A curated JSON dataset of 50 popular AI tools organized by category for developers, researchers, product teams, and AI enthusiasts.
 
-This repository provides a clean, structured JSON dataset of real AI products organized by category. It is designed to be easy to inspect, import, transform, and use in websites, apps, dashboards, internal tools, experiments, and research projects.
+This repository provides a structured collection of real AI tools with consistent metadata that can be used in websites, applications, dashboards, research projects, internal tools, and AI directories.
 
-## Features
+---
 
-- 50 real AI tools with consistent metadata
-- Human-readable JSON files
-- Curated categories for discovery and filtering
-- Stable slugs suitable for routes and indexes
-- Useful tags for search, recommendations, and UI filters
-- MIT licensed for broad reuse
+## 📊 Dataset Overview
 
-## Dataset Structure
+- 📦 50 curated AI tools
+- 🗂️ 15 organized categories
+- 📄 JSON format
+- ⚡ MIT License
+- 🔄 Easy to extend
+- 🚀 Developer friendly
+
+---
+
+## ✨ Features
+
+- 50 real AI tools
+- Clean and readable JSON
+- Consistent metadata
+- Stable URL slugs
+- Search-friendly tags
+- Categorized data
+- MIT licensed
+- Easy to integrate into any project
+
+---
+
+## 📁 Repository Structure
 
 ```text
 data/
-  tools.json
-  categories.json
+├── tools.json
+└── categories.json
 ```
 
-Each tool includes:
+---
 
-- `id`: Numeric identifier
-- `name`: Tool name
-- `slug`: URL-friendly identifier
-- `description`: Short unique description
-- `website`: Official website URL
-- `category`: Primary category
-- `pricing`: Pricing model
-- `company`: Company or organization behind the tool
-- `featured`: Boolean highlight flag
-- `tags`: Search and classification tags
+## 📄 Dataset Schema
 
-## Categories
+Each tool contains the following fields:
 
-Categories are stored in [`data/categories.json`](data/categories.json) and include areas such as AI Chat, Coding, Image Generation, Video Generation, Audio, Writing, Marketing, Productivity, Research, Automation, SEO, Design, Education, Business, and Developer Tools.
+| Field | Description |
+|-------|-------------|
+| id | Numeric identifier |
+| name | Tool name |
+| slug | URL-friendly identifier |
+| description | Short description |
+| website | Official website |
+| category | Primary category |
+| pricing | Pricing model |
+| company | Company behind the tool |
+| featured | Featured flag |
+| tags | Search and filter tags |
 
-## Example JSON
+---
+
+## 🗂 Categories
+
+The dataset currently includes 15 categories:
+
+- AI Chat
+- Audio
+- Automation
+- Business
+- Coding
+- Design
+- Developer Tools
+- Education
+- Image Generation
+- Marketing
+- Productivity
+- Research
+- SEO
+- Video Generation
+- Writing
+
+---
+
+## 💡 Example JSON
 
 ```json
 {
@@ -64,49 +107,94 @@ Categories are stored in [`data/categories.json`](data/categories.json) and incl
 }
 ```
 
-## How to Use
+---
 
-Import the JSON directly in JavaScript:
+## 🚀 Quick Start
 
-```js
+Import directly into JavaScript:
+
+```javascript
 import tools from "./data/tools.json" assert { type: "json" };
 
-const codingTools = tools.filter((tool) => tool.category === "Coding");
+const codingTools = tools.filter(
+    tool => tool.category === "Coding"
+);
+
 console.log(codingTools);
 ```
 
-Fetch it in a web app:
+Or fetch the dataset:
 
-```js
+```javascript
 const response = await fetch("/data/tools.json");
 const tools = await response.json();
 ```
 
-Use it for:
+---
+
+## 🎯 Use Cases
+
+This dataset is suitable for:
 
 - AI tool directories
-- Search and filter interfaces
-- Recommendation prototypes
-- Market research
-- Internal comparison dashboards
-- Developer demos and examples
+- Search interfaces
+- AI marketplaces
+- Recommendation systems
+- Developer projects
+- AI research
+- Educational websites
+- Internal dashboards
+- Product comparisons
+- Learning projects
 
-## License
+---
 
-This dataset is released under the [MIT License](LICENSE).
+## 🛣 Roadmap
 
-## Contributing
+Future improvements may include:
 
-Contributions are welcome. Please keep entries accurate, concise, and useful:
+- More AI tools
+- Additional metadata
+- More categories
+- Better tagging
+- API-ready exports
 
-- Add only real AI tools with working official websites
-- Use consistent categories and slugs
-- Keep descriptions original and non-promotional
-- Validate JSON before opening a pull request
+---
 
-## Website
+## 🤝 Contributing
 
-This dataset is maintained alongside the NeutrixFlow AI Tool Finder.
+Contributions are welcome.
 
-- https://neutrixflow.com
-- https://neutrixflow.com/tools
+Please ensure that:
+
+- Only real AI tools are added.
+- Official websites are used.
+- Categories remain consistent.
+- JSON stays valid.
+- Descriptions are concise and original.
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
+
+---
+
+## 🌐 Maintained by
+
+This dataset is maintained alongside the **NeutrixFlow AI Tool Finder**, a platform for discovering, exploring, and comparing AI tools.
+
+**Website**
+
+https://neutrixflow.com
+
+**AI Tool Finder**
+
+https://neutrixflow.com/tools
+
+---
+
+If you find this dataset useful, consider giving the repository a ⭐ on GitHub.
