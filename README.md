@@ -5,7 +5,7 @@
 ![AI](https://img.shields.io/badge/topic-AI-purple.svg)
 ![Dataset](https://img.shields.io/badge/type-Dataset-orange.svg)
 
-A curated JSON dataset of 50 popular AI tools organized by category for developers, researchers, product teams, and AI enthusiasts.
+A curated JSON dataset of 51 popular AI tools organized by category for developers, researchers, product teams, and AI enthusiasts.
 
 This repository provides a structured collection of real AI tools with consistent metadata that can be used in websites, applications, dashboards, research projects, internal tools, and AI directories.
 
@@ -13,7 +13,7 @@ This repository provides a structured collection of real AI tools with consisten
 
 ## 📊 Dataset Overview
 
-- 📦 50 curated AI tools
+- 📦 51 curated AI tools
 - 🗂️ 15 organized categories
 - 📄 JSON format
 - ⚡ MIT License
@@ -24,7 +24,7 @@ This repository provides a structured collection of real AI tools with consisten
 
 ## ✨ Features
 
-- 50 real AI tools
+- 51 real AI tools
 - Clean and readable JSON
 - Consistent metadata
 - Stable URL slugs
