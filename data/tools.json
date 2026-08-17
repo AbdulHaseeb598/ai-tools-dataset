@@ -798,5 +798,21 @@
       "research",
       "summarization"
     ]
+  },
+  {
+    "id": 51,
+    "name": "Agent QA",
+    "slug": "agent-qa",
+    "description": "Natural-language QA for web and mobile apps via CLI and MCP. The FSL source-available package has no fee; model, browser, or device providers may charge separately.",
+    "website": "https://github.com/vostride/agent-qa",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "company": "Vostride",
+    "featured": false,
+    "tags": [
+      "software-testing",
+      "qa",
+      "mcp"
+    ]
   }
 ]
