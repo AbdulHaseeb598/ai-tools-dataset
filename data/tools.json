@@ -798,5 +798,21 @@
       "research",
       "summarization"
     ]
+  },
+  {
+    "id": 51,
+    "name": "LobbyClip",
+    "slug": "lobbyclip",
+    "description": "Creates short Hotel Lobby-style AI duo videos from two photos of friends, couples or pets.",
+    "website": "https://www.lobbyclip.com/",
+    "category": "Video Generation",
+    "pricing": "Paid",
+    "company": "",
+    "featured": false,
+    "tags": [
+      "video",
+      "image-to-video",
+      "duo-clips"
+    ]
   }
 ]
